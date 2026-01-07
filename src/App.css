@@ -6,7 +6,61 @@
   height: 40vmin;
   pointer-events: none;
 }
+.home{
+  background-color: aqua;
+  min-height: 100vh; 
+}
+.clients{
+  background-color:#ECFDF5;
+  min-height: 100vh; 
+}
+.portfolio{
+  background-color: rgb(90, 139, 232);
+  min-height: 100vh; 
+}
+.products{
+  background-color: #A78BFA;
+  min-height: 100vh; 
+}
+button{
+  border-radius: 30px;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;                 /* spacing between links */
+  padding: 16px 30px;
+  background-color: #0f172a; /* dark blue background */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
 
+nav a {
+  text-decoration: none;
+  color: #e5e7eb;            /* light gray text */
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+nav a:hover {
+  background-color: #2563eb; /* blue hover */
+  color: #ffffff;
+}
+
+/* Active link (if you later use NavLink) */
+nav a.active {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+.service{
+  background-color:#a2a3d3;
+  min-height: 100vh; 
+}
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
     animation: App-logo-spin infinite 20s linear;
